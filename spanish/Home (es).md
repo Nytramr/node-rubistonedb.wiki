@@ -59,8 +59,8 @@ task.save();
 
 ## API
 
-* Data Base
-  * defineModel
+* Data Base 
+  * [defineModel](defineModel\ \(es\))
   * getModel
   * getSchema
 * Model
