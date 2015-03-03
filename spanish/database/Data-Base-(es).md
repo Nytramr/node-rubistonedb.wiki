@@ -1,13 +1,13 @@
 ## Data Base
 
-### Summary
+### Resumen
 
 ### Constructor
 
-### Description
+### Descripción
 
-### Properties
+### Propiedades
 
-### Methods
+### Métodos
 
-### Examples
+### Ejemplos

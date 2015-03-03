@@ -73,6 +73,7 @@ task.save();
   * fetch
   * save
 * Entity Collection
+  * delete
   * fetch
   * filter
   * get
