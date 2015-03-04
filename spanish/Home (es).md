@@ -59,24 +59,24 @@ task.save();
 
 ## API
 
-* Data Base 
-  * [defineModel](defineModel\ \(es\))
-  * getModel
-  * getSchema
-* Model
-  * create
-  * get
-  * getAll
-  * getById
-* Entity
-  * delete
-  * fetch
-  * save
-* Entity Collection
-  * delete
-  * fetch
-  * filter
-  * get
-  * getAll
-  * save
+* [Data Base](DataBase\ \(es\))
+  * [defineModel](DataBase.defineModel\ \(es\))
+  * [getModel](DataBase.getModel\ \(es\))
+  * [getSchema](DataBase.getSchema\ \(es\))
+* [Model](Model\ \(es\))
+  * [create](Model.create\ \(es\))
+  * [get](Model.get\ \(es\))
+  * [getAll](Model.getAll\ \(es\))
+  * [getById](Model.getById\ \(es\))
+* [Entity](Entity\ \(es\))
+  * [delete](Entity.delete\ \(es\))
+  * [fetch](Entity.fetch\ \(es\))
+  * [save](Entity.save\ \(es\))
+* [Entity Collection](EntityCollection\ \(es\))
+  * [delete](EntityCollection.delete\ \(es\))
+  * [fetch](EntityCollection.fetch\ \(es\))
+  * [filter](EntityCollection.filter\ \(es\))
+  * [get](EntityCollection.get\ \(es\))
+  * [getAll](EntityCollection.getAll\ \(es\))
+  * [save](EntityCollection.save\ \(es\))
   
